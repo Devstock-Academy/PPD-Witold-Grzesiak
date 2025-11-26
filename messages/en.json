@@ -1,0 +1,21 @@
+{
+  "hero": {
+    "title": "Codebusters _/>",
+    "by": "by",
+    "description": "...is a platform for effective, fast and engaging learning through practice and gamification",
+    "start": "Start learning",
+    "learnmore": "Explore the Academy"
+  },
+
+  "content": {
+    "title": "What can you learn?",
+    "p1": "Codebusters allows you to explore and practice Front-end technologies such as HTML5, CSS, and JavaScript!",
+    "p2": "You can solve tasks, climb the leaderboard, earn achievements and levels in various technologies, and even export your results and show them off!"
+  },
+
+  "trusted": {
+    "title": "Over 400 students from across the country have already trusted us",
+    "desc": "We develop educational products, run a programming academy, create software for commercial clients, provide body leasing services, and promote sports.",
+    "cta": "Meet us"
+  }
+}

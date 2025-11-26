@@ -1,12 +1,14 @@
 import LiteYouTubeEmbed from "react-lite-youtube-embed";
 import "react-lite-youtube-embed/dist/LiteYouTubeEmbed.css";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 
 type ContentProps = {
   variant?: "left" | "right";
 };
 
 const Content = ({ variant = "left" }: ContentProps) => {
+  const t = useTranslations("content");
   const isLeft = variant === "left";
 
   return (
@@ -43,18 +45,15 @@ const Content = ({ variant = "left" }: ContentProps) => {
             text-[#111928]
           "
         >
-          Czego możesz <br /> się nauczyć?
+          {t("title")}
         </h2>
 
         <p className="text-[20px] text-[#222426] leading-[30px]">
-          Codebusters pozwoli Ci poznawać i w praktyce ćwiczyć technologie
-          Front-end, takie jak HTML5, CSS oraz JavaScript!
+          {t("p1")}
         </p>
 
         <p className="text-[20px] text-[#222426] leading-[30px]">
-          Możesz rozwiązywać zadania, piąć się w rankingu, zdobywać osiągnięcia
-          i poziomy znajomości różnych technologii, a nawet wyeksportować swoje
-          wyniki i pochwalić się nimi!
+          {t("p2")}
         </p>
       </div>
 
@@ -77,7 +76,6 @@ const Content = ({ variant = "left" }: ContentProps) => {
           className="object-cover"
         />
 
-        {/* PLAY BUTTON */}
         <div
           className="
             absolute 

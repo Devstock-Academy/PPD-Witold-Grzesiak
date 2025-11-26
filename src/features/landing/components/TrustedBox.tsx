@@ -1,6 +1,9 @@
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 const TrustedBox = () => {
+  const t = useTranslations("trusted");
+
   return (
     <div
       className="
@@ -24,7 +27,7 @@ const TrustedBox = () => {
             text-[#111928]
           "
         >
-          Zaufało nam już 400+ kursantów z całego kraju
+          {t("title")}
         </h3>
 
         <p
@@ -35,9 +38,7 @@ const TrustedBox = () => {
             font-light
           "
         >
-          Rozwijamy produkty edukacyjne, prowadzimy akademię programowania,
-          tworzymy software dla klientów komercyjnych, prowadzimy body leasing
-          i promujemy sport
+          {t("desc")}
         </p>
       </div>
 
@@ -52,10 +53,10 @@ const TrustedBox = () => {
             hover:underline
           "
         >
-          Poznaj nas
+          {t("cta")}
         </Link>
 
-        {/* Chevron icon (minimal) */}
+        {/* Chevron icon */}
         <svg
           width="20"
           height="20"
@@ -77,3 +78,4 @@ const TrustedBox = () => {
 };
 
 export default TrustedBox;
+

@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+.btn-red {
+  @apply flex items-center justify-center
+         px-5 py-3 gap-2
+         w-[200px] h-[48px]
+         bg-[#F74746] rounded-lg
+         text-base font-medium text-white;
+}
+
+
+.btn-white {
+  @apply flex items-center justify-center
+         px-5 py-3 gap-2
+         w-[200px] h-[48px]
+         border border-white rounded-lg
+         text-base font-medium text-white;
+}

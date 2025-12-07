@@ -7,6 +7,8 @@ module.exports = {
     './features/**/*.{js,ts,jsx,tsx,mdx}',
     './app/**/*.{js,ts,jsx,tsx,mdx}',
     'node_modules/flowbite-react/**/*.{js,jsx,ts,tsx}',
+    "./src/**/*.{js,ts,jsx,tsx}",
+    "./public/**/*.svg"
   ],
   theme: {
     extend: {},

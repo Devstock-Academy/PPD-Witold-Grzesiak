@@ -1,4 +1,5 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {}
+const createNextIntlPlugin = require('next-intl/plugin');
 
-module.exports = nextConfig
+module.exports = createNextIntlPlugin()({
+  reactStrictMode: true
+});

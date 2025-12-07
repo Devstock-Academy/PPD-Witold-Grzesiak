@@ -1,4 +1,8 @@
 import { redirect } from 'next/navigation';
-export default function Home() {
-  redirect('/pl/landing');
+
+interface Props { params: { locale: string } }
+
+export default function LocaleIndex({ params: { locale } }: Props) {
+
+  redirect(`/${locale}/landing`);
 }

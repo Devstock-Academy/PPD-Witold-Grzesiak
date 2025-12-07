@@ -1,26 +1,17 @@
-import {NextIntlClientProvider} from 'next-intl';
-import {notFound} from 'next/navigation';
-import '@/app/globals.css';
-import SignOutLayout from '@/features/signOutLayout/layout';
+import { NextIntlClientProvider } from 'next-intl'
+import { notFound } from 'next/navigation'
+import SignOutLayout from '@/features/signOutLayout/layout'
+import '@/app/globals.css'
 
-export const metadata = {
-  title: 'Codebusters'
-};
+interface Props { children: React.ReactNode; params: { locale: string } }
 
-export default async function LocaleLayout({
-  children,
-  params
-}: {
-  children: React.ReactNode;
-  params: { locale: string };
-}) {
-  const { locale } = params;
-
-  let messages;
+export default async function LocaleLayout({ children, params }: Props) {
+  const { locale } = params
+  let messages
   try {
-    messages = (await import(`../../../messages/${locale}.json`)).default;
+    messages = (await import(`../../../messages/${locale}.json`)).default
   } catch {
-    notFound();
+    notFound()
   }
 
   return (
@@ -31,5 +22,5 @@ export default async function LocaleLayout({
         </NextIntlClientProvider>
       </body>
     </html>
-  );
+  )
 }

@@ -1,1 +1,1 @@
-declare module "react-lite-youtube-embed";
+declare module 'react-lite-youtube-embed'

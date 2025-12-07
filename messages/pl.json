@@ -9,13 +9,17 @@
 
   "content": {
     "title": "Czego możesz się nauczyć?",
-    "p1": "Codebusters pozwoli Ci poznawać i w praktyce ćwiczyć technologie Front-end, takie jak HTML5, CSS oraz JavaScript!",
-    "p2": "Możesz rozwiązywać zadania, piąć się w rankingu, zdobywać osiągnięcia i poziomy znajomości różnych technologii, a nawet wyeksportować swoje wyniki i pochwalić się nimi!"
+    "firstParagraph": "Codebusters pozwoli Ci poznawać i w praktyce ćwiczyć technologie Front-end, takie jak HTML5, CSS oraz JavaScript!",
+    "secondParagraph": "Możesz rozwiązywać zadania, piąć się w rankingu, zdobywać osiągnięcia i poziomy znajomości różnych technologii, a nawet wyeksportować swoje wyniki i pochwalić się nimi!"
   },
 
   "trusted": {
     "title": "Zaufało nam już 400+ kursantów z całego kraju",
     "desc": "Rozwijamy produkty edukacyjne, prowadzimy akademię programowania, tworzymy software dla klientów komercyjnych, prowadzimy body leasing i promujemy sport.",
     "cta": "Poznaj nas"
+  },
+  "topbar": {
+    "login": "Zaloguj się",
+    "signup": "Rejestracja"
   }
 }

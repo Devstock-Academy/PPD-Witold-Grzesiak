@@ -38,10 +38,12 @@
     "test-sprint-6": "vitest run __tests__/sprint-6/"
   },
   "dependencies": {
+    "clsx": "^2.1.1",
     "eslint": "8.41.0",
     "eslint-config-next": "13.4.4",
     "flowbite": "^1.6.5",
     "flowbite-react": "^0.4.7",
+    "lite-youtube-embed": "^0.3.4",
     "next": "14.2.24",
     "next-intl": "^4.5.5",
     "react": "18.2.0",
